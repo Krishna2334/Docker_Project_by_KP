@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  
 # Flask App with MySQL Docker Setup
 
@@ -128,3 +129,7 @@ docker run -d \
 
 ```
 
+=======
+# Docker_Project_by_KP
+Docker Project
+>>>>>>> ec0413f9dbad26fa5bfb44b01af4555e30863045
